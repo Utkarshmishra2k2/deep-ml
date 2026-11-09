@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:04:30.988Z",
+  "generated_at": "2026-12-19T09:13:00.986Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -1094,6 +1094,84 @@
       "last_pushed_at": "2026-12-07T10:04:29.110Z",
       "language": "python",
       "lines": 24
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-11-09T02:59:16.997Z",
+      "last_pushed_at": "2026-11-09T02:59:16.997Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-11-09T03:02:13.182Z",
+      "last_pushed_at": "2026-11-09T03:02:13.182Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-11-09T03:04:02.754Z",
+      "last_pushed_at": "2026-11-09T03:04:02.754Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2026-11-09T03:05:35.927Z",
+      "last_pushed_at": "2026-11-09T03:05:35.927Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:average-speed": {
+      "kind": "intuition",
+      "id": "average-speed",
+      "title": "Average speed",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-speed",
+      "path": "intuition/average-speed-average-speed",
+      "first_solved_at": "2026-11-09T03:06:24.150Z",
+      "last_pushed_at": "2026-11-09T03:06:24.150Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:running-average": {
+      "kind": "intuition",
+      "id": "running-average",
+      "title": "Average on the go",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/running-average",
+      "path": "intuition/running-average-average-on-the-go",
+      "first_solved_at": "2026-11-09T03:08:22.735Z",
+      "last_pushed_at": "2026-11-09T03:08:22.735Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**86** solved · 69 problems · 5 labs · 12 math · 0 intuition
+**92** solved · 69 problems · 5 labs · 12 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -108,6 +108,17 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-17 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-09 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-30 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-11-09 | [solution](intuition/average-growth-average-growth) |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-11-09 | [solution](intuition/running-average-average-on-the-go) |
+| [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-09 | [solution](intuition/average-speed-average-speed) |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-09 | [solution](intuition/fair-share-fair-share) |
+| [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-09 | [solution](intuition/grade-calculator-grade-calculator) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-09 | [solution](intuition/the-billionaire-the-billionaire) |
 
 ---
 
