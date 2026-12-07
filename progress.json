@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:13:05.856Z",
+  "generated_at": "2026-12-19T09:13:08.015Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -1211,6 +1211,32 @@
       "last_pushed_at": "2026-11-15T08:59:19.559Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-07T09:55:27.134Z",
+      "last_pushed_at": "2026-12-07T09:55:27.134Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:371": {
+      "kind": "problem",
+      "id": "371",
+      "title": "Calculate Number of Parameters in Neural Network",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/371",
+      "path": "problems/0371-calculate-number-of-parameters-in-neural-network",
+      "first_solved_at": "2026-12-07T09:57:49.917Z",
+      "last_pushed_at": "2026-12-07T09:57:49.917Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
