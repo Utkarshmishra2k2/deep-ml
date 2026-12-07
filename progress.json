@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:00:03.390Z",
+  "generated_at": "2026-12-07T10:04:30.988Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -1081,6 +1081,19 @@
       "last_pushed_at": "2026-11-27T17:00:01.945Z",
       "language": "python",
       "lines": 75
+    },
+    "problem:1994": {
+      "kind": "problem",
+      "id": "1994",
+      "title": "Run the Digit Network Forward",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1994",
+      "path": "problems/1994-run-the-digit-network-forward",
+      "first_solved_at": "2026-12-07T10:04:29.110Z",
+      "last_pushed_at": "2026-12-07T10:04:29.110Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
